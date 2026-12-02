@@ -1,0 +1,9 @@
+*.class
+bin/
+.metadata/
+.settings/
+.classpath
+.project
+*.zip
+.DS_Store
+Thumbs.db
