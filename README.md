@@ -14,6 +14,7 @@
 | `04-road-trip-cost-estimator/` | Road Trip Cost Estimator GUI | Java Swing (`JFrame`), unit conversions (`miles/km`, `gal/liter`), input validation (`TripCost.java`) |
 | `05-time-interval-checker/` | Time Interval Overlap Checker GUI | `GridBagLayout`, custom `InvalidTime` exception, `Comparable` interval checks (`Interval.java`, `Time.java`) |
 | `06-graph-traversal-visualizer/` | Interactive Graph Traversal Visualizer | JavaFX (`GraphPane`, `Graph`, `Vertex`), interactive edge creation, DFS/BFS traversal, cycle & connectivity checks |
+| `07-bst-non-leaves/` | Binary Search Tree (Non-Leaf Counter) | Generic `BST<E>` implementation, recursive tree traversal, and `getNumberOfNonLeaves()` (`FindNonLeaves.java`) |
 
 ## How to Run (CLI Example)
 
